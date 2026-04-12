@@ -1,0 +1,30 @@
+# 二进制
+/AgentGo
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# 测试
+*.test
+*.out
+coverage.html
+
+# 依赖
+/vendor/
+
+# 配置（含敏感信息，不提交）
+config/config.yaml
+
+# 废弃目录
+/loss/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 系统
+.DS_Store
+Thumbs.db

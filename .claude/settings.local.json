@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go build:*)",
+      "Bash(docker --version)",
+      "Bash(docker run:*)",
+      "Bash(docker rm agentgo-mysql:*)",
+      "Bash(export PATH=\"/e/GoSDK/go1.24.13/bin:$PATH\")",
+      "Bash(go run:*)",
+      "Bash(curl -s http://127.0.0.1:9090/api/v1/user/ping)",
+      "Bash(kill %1)",
+      "Bash(powershell:*)",
+      "Bash(curl:*)",
+      "Read(//e/GoSDK/**)",
+      "Bash(where go.exe)"
+    ]
+  }
+}
