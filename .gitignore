@@ -1,24 +1,40 @@
-# 二进制
+# 二进制 / 编译产物
 /AgentGo
 *.exe
 *.exe~
 *.dll
 *.so
 *.dylib
-
-# 测试
 *.test
 *.out
-coverage.html
+
+# 配置（含敏感信息）
+config/config.yaml
 
 # 依赖
 /vendor/
 
-# 配置（含敏感信息，不提交）
-config/config.yaml
-
 # 废弃目录
 /loss/
+
+# 日志
+*.log
+
+# 测试
+/test
+coverage.html
+
+# 学习笔记（个人本地文件）
+/learn/
+
+# Claude Code 相关（本地工具配置）
+CLAUDE.md
+.claude/
+.claudeignore
+claudeignore
+
+# 文档（本地维护，不入库）
+docs/
 
 # IDE
 .idea/
